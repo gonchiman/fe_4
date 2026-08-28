@@ -1,0 +1,115 @@
+.stack {
+  display: grid;
+  gap: 12px;
+}
+
+.notice {
+  border: 1px solid var(--color-warning);
+  border-left-width: 3px;
+  color: var(--color-warning);
+  background: var(--color-warning-soft);
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 11px;
+}
+
+.table th,
+.table td {
+  padding: 7px 8px;
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  text-align: right;
+  vertical-align: middle;
+}
+
+.table th:last-child,
+.table td:last-child {
+  border-right: 0;
+}
+
+.table tr:last-child th,
+.table tr:last-child td {
+  border-bottom: 0;
+}
+
+.table thead th {
+  background: var(--color-surface-soft);
+  font-weight: 700;
+}
+
+.table thead th:first-child,
+.table tbody th {
+  width: 76px;
+  text-align: left;
+}
+
+.metricCell {
+  position: relative;
+  min-width: 88px;
+  overflow: hidden;
+  font-family: var(--font-mono);
+}
+
+.metricBar {
+  position: absolute;
+  z-index: 0;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  max-width: 100%;
+  background: rgb(36 94 168 / 9%);
+}
+
+.metricBarAlternate {
+  background: rgb(159 61 70 / 8%);
+}
+
+.metricValue {
+  position: relative;
+  z-index: 1;
+}
+
+.weaponNote {
+  margin: 0;
+  padding: 10px 12px;
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.empty {
+  min-height: 190px;
+  padding: 24px 16px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.empty p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+@media (max-width: 520px) {
+  .table {
+    font-size: 10px;
+  }
+
+  .table th,
+  .table td {
+    padding: 6px 5px;
+  }
+
+  .table thead th:first-child,
+  .table tbody th {
+    width: 56px;
+  }
+}

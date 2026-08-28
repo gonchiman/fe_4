@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#fff" />
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#222" stroke-width="4" />
+  <text
+    x="32"
+    y="39"
+    fill="#222"
+    font-family="Arial, sans-serif"
+    font-size="21"
+    font-weight="700"
+    text-anchor="middle"
+  >FE4</text>
+</svg>

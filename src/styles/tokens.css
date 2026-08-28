@@ -1,0 +1,38 @@
+:root {
+  --color-background: #fff;
+  --color-surface-soft: #f7f7f7;
+  --color-surface-hover: #f3f3f3;
+  --color-surface-disabled: #f4f4f4;
+  --color-border: #d6d6d6;
+  --color-border-strong: #aaa;
+  --color-text: #222;
+  --color-text-soft: #444;
+  --color-text-muted: #666;
+  --color-primary: #222;
+  --color-primary-hover: #000;
+  --color-link: #245ea8;
+  --color-success: #237a35;
+  --color-success-soft: #f4fbf6;
+  --color-warning: #765400;
+  --color-warning-soft: #fffaf0;
+  --color-danger: #b42318;
+  --color-danger-soft: #fff7f7;
+  --color-series-a: #245ea8;
+  --color-series-b: #9f3d46;
+
+  --font-sans: "Yu Gothic", "YuGothic", "Hiragino Kaku Gothic ProN",
+    system-ui, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  --space-1: 4px;
+  --space-2: 6px;
+  --space-3: 8px;
+  --space-4: 10px;
+  --space-5: 12px;
+  --space-6: 14px;
+  --space-7: 16px;
+  --space-8: 20px;
+  --space-9: 28px;
+
+  --content-max: 1440px;
+}
